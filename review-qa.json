@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-12-18T07:16:52.104Z",
+  "browser": "145.0.7632.6",
+  "external": [],
+  "runs": [
+    {
+      "width": 1360,
+      "pageWidth": 1360,
+      "canPlay": "probably",
+      "ready": 4,
+      "error": null,
+      "duration": 21.2,
+      "cues": [
+        1.8,
+        6.2,
+        10.9,
+        12
+      ],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "comparison": 2,
+      "selected": 3,
+      "restore": 8
+    },
+    {
+      "width": 390,
+      "pageWidth": 390,
+      "canPlay": "probably",
+      "ready": 4,
+      "error": null,
+      "duration": 21.2,
+      "cues": [
+        1.8,
+        6.2,
+        10.9,
+        12
+      ],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "comparison": 2,
+      "selected": 3,
+      "restore": 8
+    }
+  ]
+}

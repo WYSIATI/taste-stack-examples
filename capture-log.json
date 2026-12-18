@@ -1,0 +1,430 @@
+{
+  "time": "2026-12-18T07:05:39.958Z",
+  "source": "Nightshift, an offline example from the 2026-12-14 Midnight Web review. No customer or live system.",
+  "inputs": {
+    "index.html": "4799734fc605d7f040b9a0a687f3c9c050d3163d82b3a78d23a7aa1c0b893c14",
+    "dashboard.html": "faa06bfe3db6b4069a38493b1eba7c72de0bcae75558faf8f30dd0c7746cddc6",
+    "styles.css": "8165b1b811608688c1a488ccdd5cd595c81077ab27b77afd8a14e3c512879abe"
+  },
+  "sizes": [
+    {
+      "width": 1440,
+      "height": 810,
+      "dpr": 2,
+      "states": [
+        {
+          "name": "home",
+          "heading": "Which jobs failed overnight?",
+          "control": "View jobs",
+          "button": [
+            574.33,
+            338.19,
+            125.31,
+            44
+          ],
+          "pageHeight": 939,
+          "pageWidth": 1440,
+          "y": 0,
+          "rows": [],
+          "fonts": [
+            [
+              "Geist",
+              "loaded"
+            ],
+            [
+              "Geist Mono",
+              "loaded"
+            ]
+          ],
+          "sha256": "f50d3f085d5fdd250eb643e4977c63b596c781a521618db830a253556fc51e49"
+        },
+        {
+          "name": "all",
+          "heading": "Overnight report",
+          "control": "Failed (3)",
+          "button": [
+            1156.83,
+            493.14,
+            90.17,
+            44
+          ],
+          "pageHeight": 1048,
+          "pageWidth": 1440,
+          "y": 0,
+          "rows": [
+            {
+              "name": "sync-inventory",
+              "status": "Failed",
+              "why": "Timeout",
+              "rect": [
+                169,
+                608.13,
+                1102,
+                39.39
+              ]
+            },
+            {
+              "name": "export-ledger",
+              "status": "Failed",
+              "why": "Write denied",
+              "rect": [
+                169,
+                647.52,
+                1102,
+                39.39
+              ]
+            },
+            {
+              "name": "pull-catalog",
+              "status": "Failed",
+              "why": "Timeout",
+              "rect": [
+                169,
+                686.91,
+                1102,
+                39.39
+              ]
+            },
+            {
+              "name": "archive-events",
+              "status": "Passed",
+              "why": "—",
+              "rect": [
+                169,
+                726.3,
+                1102,
+                39.39
+              ]
+            },
+            {
+              "name": "refresh-cache",
+              "status": "Passed",
+              "why": "—",
+              "rect": [
+                169,
+                765.69,
+                1102,
+                39.39
+              ]
+            },
+            {
+              "name": "index-search",
+              "status": "Passed",
+              "why": "—",
+              "rect": [
+                169,
+                805.08,
+                1102,
+                39.39
+              ]
+            },
+            {
+              "name": "sync-mail",
+              "status": "Passed",
+              "why": "—",
+              "rect": [
+                169,
+                844.47,
+                1102,
+                39.39
+              ]
+            },
+            {
+              "name": "rotate-logs",
+              "status": "Passed",
+              "why": "—",
+              "rect": [
+                169,
+                883.86,
+                1102,
+                39.39
+              ]
+            }
+          ],
+          "fonts": [
+            [
+              "Geist",
+              "loaded"
+            ],
+            [
+              "Geist Mono",
+              "loaded"
+            ]
+          ],
+          "sha256": "cae6f5891497110e9d5cf806fc14f6aa1add682d8ef351c4eadd9d73b003f304"
+        },
+        {
+          "name": "failed",
+          "heading": "Overnight report",
+          "control": "Failed (3)",
+          "button": [
+            1156.83,
+            493.14,
+            90.17,
+            44
+          ],
+          "pageHeight": 851,
+          "pageWidth": 1440,
+          "y": 0,
+          "rows": [
+            {
+              "name": "sync-inventory",
+              "status": "Failed",
+              "why": "Timeout",
+              "rect": [
+                169,
+                608.13,
+                1102,
+                39.39
+              ]
+            },
+            {
+              "name": "export-ledger",
+              "status": "Failed",
+              "why": "Write denied",
+              "rect": [
+                169,
+                647.52,
+                1102,
+                39.39
+              ]
+            },
+            {
+              "name": "pull-catalog",
+              "status": "Failed",
+              "why": "Timeout",
+              "rect": [
+                169,
+                686.91,
+                1102,
+                39.39
+              ]
+            }
+          ],
+          "fonts": [
+            [
+              "Geist",
+              "loaded"
+            ],
+            [
+              "Geist Mono",
+              "loaded"
+            ]
+          ],
+          "sha256": "415073caaaacca9684eb14e690c6309b016bb8ccc171bc601a9c2f19fc0d36eb"
+        }
+      ],
+      "restoreCount": 8
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "states": [
+        {
+          "name": "home",
+          "heading": "Which jobs failed overnight?",
+          "control": "View jobs",
+          "button": [
+            16,
+            324.19,
+            358,
+            44
+          ],
+          "pageHeight": 1012,
+          "pageWidth": 390,
+          "y": 0,
+          "rows": [],
+          "fonts": [
+            [
+              "Geist",
+              "loaded"
+            ],
+            [
+              "Geist Mono",
+              "loaded"
+            ]
+          ],
+          "sha256": "4132a20bd3c8764d1d283f21bd3ae195c23450fa256c57dd5be1b80becd156a7"
+        },
+        {
+          "name": "all",
+          "heading": "Overnight report",
+          "control": "Failed (3)",
+          "button": [
+            104.81,
+            656.72,
+            90.17,
+            44
+          ],
+          "pageHeight": 1255,
+          "pageWidth": 390,
+          "y": 0,
+          "rows": [
+            {
+              "name": "sync-inventory",
+              "status": "Failed",
+              "why": "Timeout",
+              "rect": [
+                17,
+                760.91,
+                356,
+                55.38
+              ]
+            },
+            {
+              "name": "export-ledger",
+              "status": "Failed",
+              "why": "Write denied",
+              "rect": [
+                17,
+                816.28,
+                356,
+                55.38
+              ]
+            },
+            {
+              "name": "pull-catalog",
+              "status": "Failed",
+              "why": "Timeout",
+              "rect": [
+                17,
+                871.66,
+                356,
+                55.38
+              ]
+            },
+            {
+              "name": "archive-events",
+              "status": "Passed",
+              "why": "—",
+              "rect": [
+                17,
+                927.03,
+                356,
+                36.19
+              ]
+            },
+            {
+              "name": "refresh-cache",
+              "status": "Passed",
+              "why": "—",
+              "rect": [
+                17,
+                963.22,
+                356,
+                36.19
+              ]
+            },
+            {
+              "name": "index-search",
+              "status": "Passed",
+              "why": "—",
+              "rect": [
+                17,
+                999.41,
+                356,
+                36.19
+              ]
+            },
+            {
+              "name": "sync-mail",
+              "status": "Passed",
+              "why": "—",
+              "rect": [
+                17,
+                1035.59,
+                356,
+                36.19
+              ]
+            },
+            {
+              "name": "rotate-logs",
+              "status": "Passed",
+              "why": "—",
+              "rect": [
+                17,
+                1071.78,
+                356,
+                36.19
+              ]
+            }
+          ],
+          "fonts": [
+            [
+              "Geist",
+              "loaded"
+            ],
+            [
+              "Geist Mono",
+              "loaded"
+            ]
+          ],
+          "sha256": "37f21c14871675b3021e4fd7f3c58cdeae6876ab4c9f30925ead23e936842cc4"
+        },
+        {
+          "name": "failed",
+          "heading": "Overnight report",
+          "control": "Failed (3)",
+          "button": [
+            104.81,
+            656.72,
+            90.17,
+            44
+          ],
+          "pageHeight": 1074,
+          "pageWidth": 390,
+          "y": 0,
+          "rows": [
+            {
+              "name": "sync-inventory",
+              "status": "Failed",
+              "why": "Timeout",
+              "rect": [
+                17,
+                760.91,
+                356,
+                55.38
+              ]
+            },
+            {
+              "name": "export-ledger",
+              "status": "Failed",
+              "why": "Write denied",
+              "rect": [
+                17,
+                816.28,
+                356,
+                55.38
+              ]
+            },
+            {
+              "name": "pull-catalog",
+              "status": "Failed",
+              "why": "Timeout",
+              "rect": [
+                17,
+                871.66,
+                356,
+                55.38
+              ]
+            }
+          ],
+          "fonts": [
+            [
+              "Geist",
+              "loaded"
+            ],
+            [
+              "Geist Mono",
+              "loaded"
+            ]
+          ],
+          "sha256": "30f17ba8d1a3970f443e1df347d47222a8adc34389272dd0ecbc4a2f1db61de1"
+        }
+      ],
+      "restoreCount": 8
+    }
+  ],
+  "browser": "145.0.7632.6"
+}

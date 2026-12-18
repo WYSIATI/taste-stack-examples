@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file:; media-src 'self' file:; font-src 'self' file:">
+<title>Nightshift · 网页与短片核对</title>
+<style>
+@font-face{font-family:Geist;src:url('demo/fonts/geist-latin.woff2');font-weight:100 900}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#f7f7fa;--muted:#aab2c3;--a:#79e8f7;--line:#2b3340}
+body{margin:0;color:var(--ink);background:#0b0c11;font:16px/1.63 Geist,"PingFang SC",system-ui,sans-serif}
+main{max-width:1360px;margin:auto;padding:25px clamp(18px,4vw,64px) 44px}
+header,.links,.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 22px}
+header{padding-bottom:18px;border-bottom:1px solid var(--line);font-size:14px}
+header b{display:flex;align-items:center;gap:10px;font-size:18px}
+svg{width:25px;height:25px;color:var(--a)}
+.links{justify-content:flex-start}
+a{color:var(--a);text-underline-offset:.24em}
+h1{font-size:clamp(25px,3.5vw,44px);letter-spacing:-.04em;line-height:1.25;margin:30px 0 10px}
+h2{font-size:19px;margin:0 0 12px;letter-spacing:-.02em}
+p{color:var(--muted);margin:0 0 1em}strong{color:var(--ink);font-weight:600}
+section{display:grid;gap:clamp(20px,2.7vw,40px);align-items:start;grid-template-columns:minmax(0,2.6fr) minmax(285px,1fr);margin-top:25px}
+video{display:block;width:100%;background:#000;aspect-ratio:16/9;border-radius:12px;margin-inline:auto}
+#player{align-content:center;aspect-ratio:16/9;background:#161820;border-radius:12px}
+.small video{max-width:390px}
+.bar{margin-top:14px;color:var(--muted);font-size:13px}
+button{font:inherit;background:none;border:0;color:inherit;cursor:pointer;text-align:left}
+button:focus-visible,a:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+#size{border-radius:30px;padding:6px 12px;border:1px solid #545d6e;color:var(--ink)}
+#size:hover,#size[aria-pressed=true]{color:#11151b;background:var(--a)}
+ol{margin:0;list-style:none;padding:0}
+li button{display:block;border-top:1px solid var(--line);width:100%;padding:12px 6px}
+li button:hover,li button[aria-current]{background:#151c25}
+time{color:var(--a);font-size:13px;font-variant-numeric:tabular-nums;display:inline-block;width:58px}
+small{font-size:14px;color:var(--muted);line-height:1.6;display:block;margin:4px 0 0}
+aside{display:grid;gap:30px;grid-template-columns:1fr 1fr;padding-top:22px;margin-top:24px;border-top:1px solid var(--line)}
+aside p{font-size:15px}
+details{border-top:1px solid var(--line);padding:18px 0}summary{cursor:pointer;color:var(--a);font-weight:550}.compare{display:flex;justify-content:center;align-items:flex-start;flex-wrap:wrap;gap:18px 36px}.compare figure{width:min(358px,100%);margin:0}.compare img{width:100%;height:auto;display:block}figcaption{margin:8px 0}details p{margin:12px 0 16px}footer{font-size:13px;color:var(--muted)}
+@media(max-width:960px){section{display:block}ol{display:grid;grid-template-columns:1fr 1fr;column-gap:15px}section h2{margin-top:20px}li button{height:100%}}
+@media(max-width:640px){aside,ol{grid-template-columns:1fr}aside{gap:12px}h1{margin-top:20px}.bar{gap:10px}li button{padding:12px 2px}}
+</style>
+</head>
+<body><main>
+<header><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 15.2A9 9 0 0 1 8.8 4a9 9 0 1 0 11.2 11.2ZM17 2v7m-3.5-3.5h7"/></svg>Nightshift</b><div class="links"><span>网页与短片 · 2026.12.18</span><a href="demo/edited/index.html" target="_blank" rel="noopener">打开可操作网页 ↗</a><a href="nightshift-review.mp4">单独看短片</a></div></header>
+<h1>整晚失败了 32 次，短片为什么只显示 3 次？</h1>
+<p>网页的统计范围是整晚 1,248 次运行。影片点开的是最近 8 次，其中 3 次失败。两组数字都来自同一份虚构数据。</p>
+<section>
+<div>
+<div id="player"><video playsinline controls preload="metadata" aria-label="Nightshift 无声操作示例" aria-describedby="sequence" src="nightshift-review.mp4" poster="qa-final/s01-1.88.jpg"></video></div>
+<div class="bar"><span>Close-Up · 21.2 秒 · 1080p30 · 无声</span><button id="size" aria-pressed="false">按 390 px 宽查看</button></div>
+</div>
+<div><h2>点选时间查看对应画面</h2>
+<ol id="sequence">
+<li><button data-time="1.8"><time>01.80 s</time>网页提出的问题<small>哪几项任务在夜间失败了？先在网页上确认问题，再看短片。</small></button></li>
+<li><button data-time="6.2"><time>06.20 s</time>打开报告<small>光标点击 View jobs，页面切换到同一批任务的整晚汇总。</small></button></li>
+<li><button data-time="10.9"><time>10.90 s</time>筛选最近 8 次<small>此时仍有 8 行。观察 Failed (3) 按钮和画面下方的说明。</small></button></li>
+<li><button data-time="12.0"><time>12.00 s</time>核对失败原因<small>只剩 3 行。两次超时，一次拒绝写入。回到网页点 All (8) 可以恢复。</small></button></li>
+</ol></div>
+</section>
+<aside>
+<div><h2>哪些内容实际运行过</h2><p>沿用 Midnight 网页实验，离线浏览器实际点击、筛选并恢复列表。Close-Up 使用三个状态的原图完成渲染。镜头和光标按网页坐标编排。这里只验证这条操作路径，尚未测试用户是否看懂。</p></div>
+<div><h2>缩小后出现的限制</h2><p>在 390 像素宽的播放器里，放大后的筛选按钮仍只有约 26 像素宽。可以辨认筛选动作，逐行读原因很费力。建议在正式移动版中为失败原因单独留一个镜头。这里保留了原始实验结果。</p></div>
+</aside>
+<details><summary>对照手机网页，看看为什么不宜直接缩小横屏片</summary>
+<p>同一个筛选按钮，页面在 390 像素宽时是 <strong>90 × 44</strong>，横屏片缩到同宽后约为 <strong>26 × 13</strong>。下图来自本地网页在手机宽度下的实际排版。这里截的是表格区域，未制作竖屏影片。</p>
+<div class="compare">
+<figure><figcaption>筛选前 · 最近 8 条</figcaption><img src="stills/jobs-all.png" alt="窄屏最近八次运行，失败的三行排在前面"></figure>
+<figure><figcaption>筛选后 · 留下 3 条</figcaption><img src="stills/jobs-failed.png" alt="三条失败运行，原因分别为超时、拒绝写入和超时"></figure>
+</div></details>
+<footer>Nightshift 技术案例 · 独立安装、真实访问与购买均不计入本次实验</footer>
+</main>
+<script>
+const video=document.querySelector('video'),player=document.querySelector('#player'),resize=document.querySelector('#size')
+const cues=[...document.querySelectorAll('[data-time]')]
+function mark(){let active=cues.filter(b=>+b.dataset.time<=video.currentTime+.02).pop(); for(let b of cues) if(b===active)b.setAttribute('aria-current','time');else b.removeAttribute('aria-current')}
+for(let b of cues)b.onclick=()=>{video.pause();video.currentTime=+b.dataset.time;mark();if(video.getBoundingClientRect().bottom<100)video.scrollIntoView({block:'center'})}
+video.addEventListener('timeupdate',mark)
+resize.onclick=()=>{const small=player.classList.toggle('small');resize.setAttribute('aria-pressed',String(small));resize.textContent=small?'恢复宽屏预览':'按 390 px 宽查看'}
+new ResizeObserver(()=>{resize.hidden=player.clientWidth<=390}).observe(player)
+</script></body></html>

@@ -1,0 +1,153 @@
+{
+  "time": "2026-12-18T07:16:51.624Z",
+  "width": 390,
+  "height": 844,
+  "scale": 2,
+  "states": [
+    {
+      "state": "all",
+      "scrollY": 374,
+      "control": [
+        104.81,
+        282.72,
+        90.17,
+        44
+      ],
+      "rows": [
+        {
+          "name": "sync-inventory",
+          "rect": [
+            17,
+            386.91,
+            356,
+            55.38
+          ],
+          "why": "Timeout",
+          "reasonWidth": 103.16
+        },
+        {
+          "name": "export-ledger",
+          "rect": [
+            17,
+            442.28,
+            356,
+            55.38
+          ],
+          "why": "Write denied",
+          "reasonWidth": 103.16
+        },
+        {
+          "name": "pull-catalog",
+          "rect": [
+            17,
+            497.66,
+            356,
+            55.38
+          ],
+          "why": "Timeout",
+          "reasonWidth": 103.16
+        },
+        {
+          "name": "archive-events",
+          "rect": [
+            17,
+            553.03,
+            356,
+            36.19
+          ],
+          "why": "—",
+          "reasonWidth": 0
+        },
+        {
+          "name": "refresh-cache",
+          "rect": [
+            17,
+            589.22,
+            356,
+            36.19
+          ],
+          "why": "—",
+          "reasonWidth": 0
+        },
+        {
+          "name": "index-search",
+          "rect": [
+            17,
+            625.41,
+            356,
+            36.19
+          ],
+          "why": "—",
+          "reasonWidth": 0
+        },
+        {
+          "name": "sync-mail",
+          "rect": [
+            17,
+            661.59,
+            356,
+            36.19
+          ],
+          "why": "—",
+          "reasonWidth": 0
+        },
+        {
+          "name": "rotate-logs",
+          "rect": [
+            17,
+            697.78,
+            356,
+            36.19
+          ],
+          "why": "—",
+          "reasonWidth": 0
+        }
+      ]
+    },
+    {
+      "state": "failed",
+      "scrollY": 230,
+      "control": [
+        104.81,
+        426.72,
+        90.17,
+        44
+      ],
+      "rows": [
+        {
+          "name": "sync-inventory",
+          "rect": [
+            17,
+            530.91,
+            356,
+            55.38
+          ],
+          "why": "Timeout",
+          "reasonWidth": 103.16
+        },
+        {
+          "name": "export-ledger",
+          "rect": [
+            17,
+            586.28,
+            356,
+            55.38
+          ],
+          "why": "Write denied",
+          "reasonWidth": 103.16
+        },
+        {
+          "name": "pull-catalog",
+          "rect": [
+            17,
+            641.66,
+            356,
+            55.38
+          ],
+          "why": "Timeout",
+          "reasonWidth": 103.16
+        }
+      ]
+    }
+  ]
+}

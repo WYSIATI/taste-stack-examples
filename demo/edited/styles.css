@@ -1,0 +1,147 @@
+@font-face{font-family:Geist;src:url(../fonts/geist-latin.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Geist Mono';src:url(../fonts/geist-mono-latin.woff2) format('woff2');font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+html{color-scheme:dark;background:#0A0B10;color:#E8EAF2;font:400 1rem/1.6 "Geist", system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;-webkit-font-smoothing:antialiased;scroll-padding-top:6rem}
+body,h1,h2,p,figure,dl,dd{margin:0}
+a,.btn,.brand,.tools,.period,.eyebrow,.row,.actions,figcaption,figcaption span,.titlebar,.dots,footer,nav,.filters,label,.result{display:flex;align-items:center;gap:0.5rem}
+a{color:inherit;text-decoration:none;min-height:44px;font-size:0.875rem;font-weight:500;transition:color 150ms linear}
+a:hover{color:#6EE7F9}
+:focus-visible,.filters label:has(:focus-visible){outline:2px solid #6EE7F9;outline-offset:0.25rem}
+header{position:sticky;top:0;z-index:2;background:#12141D;border-bottom:1px solid rgb(232 234 242 / 0.08)}
+@supports(backdrop-filter:blur(16px)){header{background:rgb(26 29 43 / 0.6);backdrop-filter:blur(16px)}}
+.wrap{max-width:72rem;margin-inline:auto;padding-inline:1.5rem}
+nav,footer,.row,figcaption{justify-content:space-between}
+nav{height:4rem}
+.brand{font-size:1.125rem;font-weight:600;letter-spacing:-0.025em}
+.tools{gap:1.5rem}
+.icon{display:block;flex:none;width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+.brand svg,.eyebrow svg,figcaption svg{color:#6EE7F9}
+.brand svg{width:1.5rem;height:1.5rem}
+.sample,.period,.eyebrow,small,.titlebar,.axis,.peak,dt,.jobs p,thead,tbody th,.amt,.date{color:#A4AABF;font:500 0.75rem/1.6 "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;white-space:nowrap}
+h1,h2{font-weight:600;line-height:1.2;letter-spacing:-0.025em;text-wrap:balance}
+h1{font-size:1.75rem}
+h2{font-size:1.375rem}
+p{color:#A4AABF}
+.hero{position:relative;border-bottom:1px solid rgb(232 234 242 / 0.08)}
+.hero:before{content:"";position:absolute;inset:0 0 auto;height:36rem;background:radial-gradient(60% 55% at 50% 0%, rgb(110 231 249 / 0.22), rgb(110 231 249 / 0) 70%);pointer-events:none}
+.hero>.wrap{position:relative}
+.intro{text-align:center;padding-top:4rem}
+.eyebrow{text-transform:uppercase;letter-spacing:0.08em;color:#6EE7F9}
+.intro .eyebrow{justify-content:center}
+.intro h1{font-size:4.5rem;line-height:1.05;letter-spacing:-0.045em;margin:1rem auto}
+@supports(background-clip:text){.intro h1{background:linear-gradient(180deg, #E8EAF2 0%, #A4AABF 100%);background-clip:text;color:transparent}}
+.intro p{max-width:48ch;text-wrap:balance;margin:auto;font-size:1.125rem}
+.actions{margin-top:1.5rem;justify-content:center;gap:0.75rem}
+.btn{background:#1A1D2B;padding-inline:1rem;border:1px solid rgb(232 234 242 / 0.08);border-top-color:rgb(232 234 242 / 0.18);border-radius:0.5rem;justify-content:center;transition:box-shadow 300ms cubic-bezier(0.16, 1, 0.3, 1),background-color 150ms linear}
+.btn:hover{background:#232739;color:#E8EAF2}
+.btn.primary{background:#6EE7F9;color:#04141A;border-color:transparent;box-shadow:0 0 32px rgb(110 231 249 / 0.18)}
+.btn.primary:hover{box-shadow:0 0 0 1px rgb(110 231 249 / 0.45), 0 0 24px rgb(110 231 249 / 0.3), 0 0 64px rgb(110 231 249 / 0.14)}
+.stage{max-width:60rem;height:26rem;overflow:hidden;margin:3rem auto 0}
+.panel{border:1px solid rgb(232 234 242 / 0.08);border-top-color:rgb(232 234 242 / 0.18);border-radius:0.75rem;background:#12141D}
+.titlebar{padding:0.75rem 1.5rem;gap:1rem;border-bottom:1px solid rgb(232 234 242 / 0.08)}
+.titlebar .sample{margin-left:auto}
+.dots i{width:0.5rem;height:0.5rem;background:#646B85}
+.summary{padding:1.5rem 2rem}
+dl{display:flex;gap:1.5rem;padding-block:1.5rem}
+dl>div{flex:1;min-width:0}
+dl>div+div{border-left:1px solid rgb(232 234 242 / 0.08);padding-left:1.5rem}
+dd{font:500 1.75rem/1.2 "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;margin-top:0.25rem;white-space:nowrap}
+dl>div:last-child dd,.failed .result{color:#FB7185}
+figure{min-width:0}
+figcaption{font-weight:500;font-size:0.875rem}
+.plot{position:relative;margin-top:1rem;color:#6EE7F9}
+.plot svg{width:100%;height:9rem;display:block}
+.gridline,.guide{stroke:rgb(232 234 242 / 0.18);stroke-width:1;vector-effect:non-scaling-stroke}
+.guide{stroke:#2B8FA1;stroke-dasharray:3 4}
+.track{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.peak{position:absolute;left:64.58%;top:12.4%;padding-left:0.5rem;transform:translateY(-50%);color:#6EE7F9}
+.axis{display:flex;justify-content:space-between;margin-top:0.5rem;color:#8B91A8}
+footer{font-size:0.875rem;padding-block:1.5rem}
+.report{padding-block:2rem}
+.heading{margin-bottom:1.5rem}
+.heading .eyebrow{margin-bottom:0.5rem}
+.overview{display:grid;grid-template-columns:1fr 2fr;gap:1.5rem;padding:1.5rem}
+.counts{border-right:1px solid rgb(232 234 242 / 0.08);padding-right:1.5rem}
+.counts dl{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding:1rem 0 0}
+.counts dl>div:first-child{grid-column:1/-1}
+.counts dl>div:nth-child(2){border:0;padding:0}
+.counts dd{font-size:1.375rem}
+.counts dl>div:first-child dd{font-size:1.75rem}
+.overview .track{filter:drop-shadow(0 0 0.5rem rgb(110 231 249 / 0.3))}
+.jobs{margin-top:1.5rem}
+.jobs .row{padding:1.5rem;flex-wrap:wrap;gap:1rem}
+.jobs p{margin-top:0.25rem}
+.filters{gap:0.25rem}
+.filters input{position:absolute;width:1px;height:1px;opacity:0}
+label{position:relative;justify-content:center;cursor:pointer;color:#A4AABF;min-height:44px;padding:0 1rem;border-radius:0.5rem;font-size:0.875rem}
+label:hover{color:#E8EAF2}
+label:has(input:checked){background:#1A1D2B;color:#6EE7F9}
+.jobs:has(#failed:checked) tbody .passed{display:none}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-spacing:0;text-align:left;font-size:0.875rem}
+th,td{border-top:1px solid rgb(232 234 242 / 0.08);padding:0.75rem 1.5rem;font-weight:400;white-space:nowrap}
+tbody th,tbody td{padding-block:0.5rem}
+tbody th{color:#E8EAF2;font-size:0.875rem}
+tbody tr:hover{background:#1A1D2B}
+.result{color:#A4AABF}
+.result:before{content:"";width:0.5rem;height:0.5rem;border-radius:0.5rem;background:currentColor}
+@media(max-width:64rem){
+.intro h1{font-size:3.5rem}
+th,td{padding-inline:1rem}
+}
+@media(max-width:48rem){
+.overview{grid-template-columns:minmax(0,1fr)}
+.counts{padding:0;border:0}
+.counts dl{display:flex}
+.counts dl>div:nth-child(2){border-left:1px solid rgb(232 234 242 / 0.08);padding-left:1.5rem}
+.counts dd,.counts dl>div:first-child dd{font-size:1.375rem}
+.summary{padding:1rem}
+th,td{padding-inline:0.5rem}
+tbody th{font-size:0.75rem}
+footer{flex-wrap:wrap}
+.tools .sample{display:none}
+}
+@media(max-width:36rem){
+.col-secondary,.axis span:nth-child(even){display:none}
+.intro h1{font-size:2.5rem;max-width:14ch}
+.intro p{font-size:1rem}
+.summary .row,.heading{align-items:flex-start;flex-direction:column}
+.heading{gap:1rem}
+dl,.counts dl{gap:0.5rem}
+dl>div+div,.counts dl>div:nth-child(2){padding-left:0.75rem}
+dd{font-size:1.375rem}
+.titlebar{padding:0.75rem 1rem}
+.dots{display:none}
+.overview,.jobs .row{padding:1rem}
+.stage{height:25rem}
+.plot svg{height:7rem}
+.peak{transform:translateY(-100%)}
+footer{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:30rem){
+.wrap{padding-inline:1rem}
+.actions{flex-direction:column}
+.btn{width:100%}
+.intro{padding-top:3rem}
+.report{padding-block:1.5rem}
+h2{font-size:1.125rem}
+table{font-size:0.75rem}
+.result{gap:0.25rem}
+}
+@media(max-width:22rem){
+.peak{transform:translate(-100%,-100%);padding-right:0.5rem}
+th,td{padding-inline:0.25rem}
+.titlebar{gap:0.25rem}
+.counts dl>div:nth-child(2),dl>div+div{padding-left:0.5rem}
+}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{transition:none!important;animation:none!important}
+}
+.reason{display:none}
+@media(max-width:36rem){
+.failed .reason{display:block;color:#A4AABF;font-size:0.75rem}
+.stage{height:26rem}
+}
+@media(max-width:22rem){
+.intro h1{font-size:1.75rem;color:#E8EAF2;background:none;letter-spacing:-0.025em}
+}

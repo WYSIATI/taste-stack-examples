@@ -1,0 +1,10 @@
+test_crop_cuts_off_first_column (test_verify.Nightshift.test_crop_cuts_off_first_column) ... ok
+test_cursor_on_the_wrong_button (test_verify.Nightshift.test_cursor_on_the_wrong_button) ... ok
+test_shift_as_recent (test_verify.Nightshift.test_shift_as_recent) ... ok
+test_true_counts (test_verify.Nightshift.test_true_counts) ... ok
+test_wrong_cause_same_count (test_verify.Nightshift.test_wrong_cause_same_count) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK

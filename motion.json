@@ -1,0 +1,402 @@
+{
+  "frames": 636,
+  "scenes": [
+    {
+      "label": "Promise",
+      "start": 0,
+      "duration": 3.2,
+      "transition": "cut"
+    },
+    {
+      "label": "Report",
+      "start": 3.2,
+      "duration": 5.8,
+      "transition": "fade"
+    },
+    {
+      "label": "Filter",
+      "start": 9,
+      "duration": 5.1,
+      "transition": "cut"
+    },
+    {
+      "label": "Causes",
+      "start": 14.1,
+      "duration": 3.5,
+      "transition": "cut"
+    },
+    {
+      "label": "Signoff",
+      "start": 17.6,
+      "duration": 3.6,
+      "transition": "fade"
+    }
+  ],
+  "clicks": [
+    {
+      "t": 6.1,
+      "frame": 183,
+      "scene": "Report",
+      "box": [
+        886.24,
+        563.31,
+        147.59,
+        51.82
+      ],
+      "cursor": [
+        960.81,
+        590
+      ],
+      "centerErrorPx": 1.1,
+      "layers": [
+        [
+          "assets/home.png",
+          1,
+          3456
+        ],
+        [
+          "assets/all.png",
+          0,
+          3456
+        ]
+      ],
+      "table": [
+        408.85,
+        829.2,
+        1297.93,
+        191.23
+      ],
+      "bottomCaption": 58.31
+    },
+    {
+      "t": 10.8,
+      "frame": 324,
+      "scene": "Filter",
+      "box": [
+        1495.06,
+        237.5,
+        127.58,
+        62.25
+      ],
+      "cursor": [
+        1559.8,
+        269.57
+      ],
+      "centerErrorPx": 1.34,
+      "layers": [
+        [
+          "assets/all.png",
+          1,
+          3456
+        ],
+        [
+          "assets/failed.png",
+          0,
+          3456
+        ]
+      ],
+      "table": [
+        97.44,
+        337.68,
+        1559.14,
+        229.72
+      ],
+      "bottomCaption": 956.89
+    }
+  ],
+  "results": [
+    {
+      "t": 6.5,
+      "frame": 195,
+      "scene": "Report",
+      "box": [
+        885.73,
+        565.97,
+        148.58,
+        52.17
+      ],
+      "cursor": [
+        966.86,
+        599.1
+      ],
+      "centerErrorPx": 9.82,
+      "layers": [
+        [
+          "assets/home.png",
+          1,
+          3456
+        ],
+        [
+          "assets/all.png",
+          1,
+          3456
+        ]
+      ],
+      "table": [
+        405.12,
+        833.66,
+        1306.66,
+        192.52
+      ],
+      "bottomCaption": 58.31
+    },
+    {
+      "t": 11.2,
+      "frame": 336,
+      "scene": "Filter",
+      "box": [
+        1501.2,
+        234.52,
+        128.14,
+        62.53
+      ],
+      "cursor": [
+        1551.85,
+        266.72
+      ],
+      "centerErrorPx": 13.45,
+      "layers": [
+        [
+          "assets/all.png",
+          1,
+          3456
+        ],
+        [
+          "assets/failed.png",
+          1,
+          3456
+        ]
+      ],
+      "table": [
+        97.44,
+        335.13,
+        1566,
+        230.73
+      ],
+      "bottomCaption": 956.89
+    },
+    {
+      "t": 12,
+      "frame": 360,
+      "scene": "Filter",
+      "box": [
+        1513.53,
+        228.55,
+        129.27,
+        63.08
+      ],
+      "cursor": [
+        1363.5,
+        261.04
+      ],
+      "centerErrorPx": 214.66,
+      "layers": [
+        [
+          "assets/all.png",
+          1,
+          3456
+        ],
+        [
+          "assets/failed.png",
+          1,
+          3456
+        ]
+      ],
+      "table": [
+        97.41,
+        330.05,
+        1579.8,
+        232.76
+      ],
+      "bottomCaption": 956.89
+    },
+    {
+      "t": 12.7,
+      "frame": 381,
+      "scene": "Filter",
+      "box": [
+        1524.3,
+        223.31,
+        130.25,
+        63.56
+      ],
+      "cursor": [
+        1360.39,
+        256.05
+      ],
+      "centerErrorPx": 229.03,
+      "layers": [
+        [
+          "assets/all.png",
+          1,
+          3456
+        ],
+        [
+          "assets/failed.png",
+          1,
+          3456
+        ]
+      ],
+      "table": [
+        97.42,
+        325.58,
+        1591.8,
+        234.53
+      ],
+      "bottomCaption": 956.89
+    }
+  ],
+  "cuts": [
+    [
+      {
+        "t": 8.966666666666667,
+        "frame": 269,
+        "scene": "Report",
+        "box": [
+          852.1,
+          430.51,
+          92.82,
+          32.59
+        ],
+        "cursor": [
+          964,
+          514.3
+        ],
+        "centerErrorPx": 94.04,
+        "layers": [
+          [
+            "assets/home.png",
+            1,
+            3456
+          ],
+          [
+            "assets/all.png",
+            1,
+            3456
+          ]
+        ],
+        "table": [
+          551.85,
+          597.74,
+          816.31,
+          120.27
+        ],
+        "bottomCaption": 58.31
+      },
+      {
+        "t": 9.033333333333333,
+        "frame": 271,
+        "scene": "Filter",
+        "box": [
+          1283.59,
+          545.29,
+          66.79,
+          32.59
+        ],
+        "cursor": [
+          964,
+          514.3
+        ],
+        "centerErrorPx": 356.14,
+        "layers": [
+          [
+            "assets/all.png",
+            1,
+            3456
+          ],
+          [
+            "assets/failed.png",
+            0,
+            3456
+          ]
+        ],
+        "table": [
+          551.85,
+          597.74,
+          816.31,
+          120.27
+        ],
+        "bottomCaption": 1004.89
+      }
+    ],
+    [
+      {
+        "t": 14.066666666666666,
+        "frame": 422,
+        "scene": "Filter",
+        "box": [
+          1283.59,
+          545.29,
+          66.79,
+          32.59
+        ],
+        "cursor": [
+          1087.48,
+          562.08
+        ],
+        "centerErrorPx": 229.5,
+        "layers": [
+          [
+            "assets/all.png",
+            1,
+            3456
+          ],
+          [
+            "assets/failed.png",
+            1,
+            3456
+          ]
+        ],
+        "table": [
+          551.85,
+          597.74,
+          816.31,
+          120.27
+        ],
+        "bottomCaption": 956.89
+      },
+      {
+        "t": 14.133333333333333,
+        "frame": 424,
+        "scene": "Causes",
+        "box": [
+          1283.57,
+          545.2,
+          66.75,
+          32.58
+        ],
+        "cursor": [
+          1087.26,
+          561.93
+        ],
+        "centerErrorPx": 229.68,
+        "layers": [
+          [
+            "assets/failed.png",
+            1,
+            3456
+          ]
+        ],
+        "table": [
+          552.33,
+          597.62,
+          815.76,
+          120.21
+        ],
+        "bottomCaption": 1004.89
+      }
+    ]
+  ],
+  "fullyFilteredShotFrames": [
+    335,
+    422
+  ],
+  "caseFonts": [
+    [
+      "Reddit Sans",
+      "loaded"
+    ]
+  ],
+  "external": [],
+  "ts": "2026-12-18T07:12:27.910Z"
+}

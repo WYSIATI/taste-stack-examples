@@ -1,0 +1,55 @@
+{
+  "source_px": [
+    1728,
+    972
+  ],
+  "control_px": [
+    1300,
+    493,
+    91,
+    45
+  ],
+  "result_px": [
+    313,
+    608,
+    1102,
+    119
+  ],
+  "crop_xywh": [
+    144,
+    162,
+    1440,
+    810
+  ],
+  "zoom": 1.2,
+  "fps": 24,
+  "total_frames": 192,
+  "state_change_frame": 96,
+  "end_is_exclusive": true,
+  "shots": [
+    {
+      "start": 0,
+      "end": 48,
+      "input": "before",
+      "action": "Establish the full screen"
+    },
+    {
+      "start": 48,
+      "end": 96,
+      "input": "before",
+      "action": "Move in, then settle"
+    },
+    {
+      "start": 96,
+      "end": 144,
+      "input": "after",
+      "action": "Show the change at the same crop"
+    },
+    {
+      "start": 144,
+      "end": 192,
+      "input": "after",
+      "action": "Return to the full screen"
+    }
+  ]
+}
